@@ -5,6 +5,6 @@
 <img width="435" alt="image" src="https://github.com/user-attachments/assets/a8a5e676-e57e-4a66-9de7-63ba3db82458">
 
   - 添加小助手
-<img width="435" alt="image" src="https://github.com/user-attachments/assets/185066a8-a58a-4c56-b26b-4054c3cd28ea">
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/266471b3-3bba-401e-984a-22791bdd9a08">
 
 期待你的加入！😊
