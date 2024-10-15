@@ -2,11 +2,8 @@
 
 想加入我们的开源大家庭？现在就扫描下方二维码，或者添加小助手，让我们把你拉进群聊吧！一起讨论、一起成长，共同探索开源的无限可能！💡
 
-  - 群聊二维码 3 群
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/8efbbaa1-5543-4246-94ec-2b27ad6d69dd">
-
-  - 3群如果满了，请加4群
-<img width="461" alt="image" src="">
+  - 群聊二维码 4群
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/3204d72e-edad-4ed4-81d7-28d738c1244d">
 
   - 添加小助手（非合作勿扰）
 <img width="461" alt="image" src="https://github.com/user-attachments/assets/3d96b773-c20d-4744-bd87-7d9e67b0d64a">
