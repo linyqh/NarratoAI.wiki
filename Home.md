@@ -5,9 +5,6 @@
   - 群聊二维码 4群
 <img width="461" alt="image" src="https://github.com/user-attachments/assets/3204d72e-edad-4ed4-81d7-28d738c1244d">
 
-  - 添加小助手（非合作勿扰）
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/3d96b773-c20d-4744-bd87-7d9e67b0d64a">
-
 期待你的加入！😊
 
 
