@@ -3,7 +3,7 @@
 想加入我们的开源大家庭？现在就扫描下方二维码，或者添加小助手，让我们把你拉进群聊吧！一起讨论、一起成长，共同探索开源的无限可能！💡
 
   - 群聊二维码 4群
-<img width="461" alt="image" src="http://121.43.145.233:31005/bad/wechat/img.jpg">
+<img width="461" alt="image" src="https://s3.scsmtech.cn/bad/wechat/img.jpg">
 
 期待你的加入！😊
 
