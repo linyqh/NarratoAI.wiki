@@ -3,13 +3,15 @@
 想加入我们的开源大家庭？现在就使用飞书扫描下方二维码！一起讨论、一起成长，共同探索开源的无限可能！💡
 
   - 群聊二维码
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/708bf549-59ce-42ab-976b-37430f4d95b5">
+<img width="461" alt="image" src="https://github.com/user-attachments/assets/f6e50551-0131-4cc9-897c-4af9828c0893">
 
 期待你的加入！😊
 
 
 或者关注我们的公众号【NarratoAI助手】
+
 回复关键词【整合包】即可获取最新下载链接！
+
 回复关键词【加群】获取付费答疑群链接！
 
-不容错过的升级体验，快来试试吧！📥
+快来试试吧！📥
