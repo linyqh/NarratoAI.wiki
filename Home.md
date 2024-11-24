@@ -2,16 +2,21 @@
 
 想加入我们的开源大家庭？现在就使用飞书扫描下方二维码！一起讨论、一起成长，共同探索开源的无限可能！💡
 
-  - 群聊二维码
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/f6e50551-0131-4cc9-897c-4af9828c0893">
+### ⚠️注意：
+#### 由于微信群聊，飞书群聊，人数限制，现在将社区群聊迁移至 discord 
 
-期待你的加入！😊
+🔗加入链接：[https://discord.gg/uVAJftcm](https://discord.gg/uVAJftcm)
 
+
+
+
+
+***
 
 或者关注我们的公众号【NarratoAI助手】
+
+![image](https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5)
 
 回复关键词【整合包】即可获取最新下载链接！
 
 回复关键词【加群】获取付费答疑群链接！
-
-快来试试吧！📥
