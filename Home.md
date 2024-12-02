@@ -5,7 +5,7 @@
 ### ⚠️注意：
 #### 由于微信群聊，飞书群聊，人数限制，现在将社区群聊迁移至 discord 
 
-🔗加入链接：[https://discord.gg/uVAJftcm](https://discord.gg/uVAJftcm)
+🔗加入链接：[https://discord.gg/V2pbAqqQNb](https://discord.gg/V2pbAqqQNb)
 
 
 
