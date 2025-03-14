@@ -23,16 +23,29 @@
 ✅ 响应速度优先于 Discord 群（尤其紧急问题）   
 🔒 设置说明：付费用于保障内容持续产出与社群长效运营  
 
-![赞赏码](https://github.com/user-attachments/assets/820678f5-4e40-41a6-97e7-3fd92d1c83d7)
-![QQ频道](https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39)
-![指南](https://github.com/user-attachments/assets/f31eea77-6062-436e-b64c-260c8fbf7fdc)
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/820678f5-4e40-41a6-97e7-3fd92d1c83d7" alt="Screenshot" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="QQ频道" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/f31eea77-6062-436e-b64c-260c8fbf7fdc" alt="指南" style="width:100%"></td>
+  </tr>
+</table>
+
+
+### 3️⃣ 微信公众号（NarratoAI助手）
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5" alt="Screenshot" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/59e42320-25fa-48d0-9c95-19949bdeca34" alt="QQ频道" style="width:10%"></td>
+  </tr>
+</table>
 
 ---
 
-### 📍 社群矩阵使用指南  
+📍 社群矩阵使用指南  
 1. **紧急问题** ➡️ 优先付费社群  
 2. **动态追踪** ➡️ Discord 免费社群  
-
+3. **自助服务** ➡️ 微信公众号  
 ---
 
 我们始终相信：  
@@ -42,14 +55,7 @@
 
 ***
 
-我们的微信公众号【NarratoAI助手】
 
-![image](https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5)
-
-回复关键词【 **整合包** 】即可获取最新下载链接！  
-回复关键词【 **加群** 】获取付费答疑群链接！
-
-***
 
 
 ## 📢 NarratoAI 重磅福利 📢
