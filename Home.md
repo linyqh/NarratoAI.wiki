@@ -27,10 +27,9 @@
   <tr>
     <td><img src="https://github.com/user-attachments/assets/820678f5-4e40-41a6-97e7-3fd92d1c83d7" alt="Screenshot" style="width:100%"></td>
     <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="QQ频道" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/f31eea77-6062-436e-b64c-260c8fbf7fdc" alt="指南" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/d2f23168-077e-4c8b-8652-307f4505c781" alt="指南" style="width:100%"></td>
   </tr>
 </table>
-
 
 ### 3️⃣ 微信公众号（NarratoAI助手）
 <table>
