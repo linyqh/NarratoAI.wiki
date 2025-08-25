@@ -73,3 +73,15 @@
 
 ***
 
+## ⚠️警告
+
+**NarratoAI 是一款完全免费的软件，近期在社交媒体(抖音等)上发现，有人将 NarratoAI 改名后售卖，下面是部分截图，切忌不要上当受骗！！！**
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/9cc0e5e4-bd5b-4655-b5ef-7d9085cdbc50" alt="11" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/464b877c-b061-4856-8260-a0ef6fad7e52" alt="22" style="width:100%"></td>
+  </tr>
+</table>
+
+
