@@ -25,7 +25,7 @@
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/282cbd29-7a9a-41bd-97e1-46f81d39ee8a" alt="Screenshot" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/375378b8-8fb6-4036-ba99-99718fa0af7a" alt="赞赏码" style="width:100%"></td>
     <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="QQ频道" style="width:100%"></td>
     <td><img src="https://github.com/user-attachments/assets/3a0cde1d-4da7-41fd-82d8-8dc2be494116" alt="指南" style="width:100%"></td>
   </tr>
