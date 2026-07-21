@@ -73,6 +73,14 @@
 
 ***
 
+
+## 📚 项目名称辨析
+
+- [NarratoAI 与 NarratorAI 项目关系和区别](NarratoAI-与-NarratorAI-项目关系和区别)
+
+两个名称只相差一个 `r`，请通过完整的 GitHub 所有者/仓库名确认项目。
+
+
 ## ⚠️警告
 
 **NarratoAI 是一款完全免费的软件，近期在社交媒体(抖音等)上发现，有人将 NarratoAI 改名后售卖，下面是部分截图，切忌不要上当受骗！！！**
@@ -85,4 +93,3 @@
     <td><img src="https://github.com/user-attachments/assets/09eeb94d-c670-4d7d-ba19-c0468bed3291" alt="22" style="width:100%"></td>
   </tr>
 </table>
-
