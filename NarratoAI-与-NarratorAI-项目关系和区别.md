@@ -36,6 +36,8 @@ Star 数是社区关注度指标，不是效果、稳定性或商业服务质量
 
 ## 三、NarratorAI 与“AI 解说大师”的关系
 
+> **⚠️ 重要辨识：NarratorAI / AI 解说大师与 [`linyqh/NarratoAI`](https://github.com/linyqh/NarratoAI) 不是同一个项目。** 根据截至 2026 年 7 月双方的公开资料，两者没有公开披露的归属、授权、合作、Fork 或继承关系。AI 解说大师不是 `linyqh/NarratoAI` 的官方商业版、子项目或官方服务入口，请用户根据完整的仓库地址和网站域名注意甄别。
+
 `AI 解说大师` 是 NarratorAI 官方网站使用的产品/品牌名称，并非官网公开的企业全称。[`jieshuo.cn`](https://jieshuo.cn/) 页脚显示的运营主体为**成都市路优优科技有限公司**。
 
 [`Narrator-AI/NarratorAI`](https://github.com/Narrator-AI/NarratorAI) 的官方 README 同时说明：
@@ -49,6 +51,8 @@ Star 数是社区关注度指标，不是效果、稳定性或商业服务质量
 公开页面未给出可直接核验的统一价格表。是否有试用、免费额度、套餐或私有化部署费用，应以其官方的最新授权与报价说明为准。
 
 ## 四、`narrator-ai-cli` 和 `narrator-ai-cli-skill` 是什么？
+
+> **⚠️ 重要辨识：`NarratorAI-Studio/narrator-ai-cli` 和 `NarratorAI-Studio/narrator-ai-cli-skill` 与 [`linyqh/NarratoAI`](https://github.com/linyqh/NarratoAI) 没有公开披露的任何关系。** 它们不是 `linyqh/NarratoAI` 的官方 CLI、官方 Skill 或配套项目，而是 Narrator AI / AI 解说大师 API 服务体系的客户端与 Agent 接入层。安装或使用前，请注意核对 GitHub 所有者、API 域名、授权方式和可能产生的费用。
 
 [`NarratorAI-Studio/narrator-ai-cli`](https://github.com/NarratorAI-Studio/narrator-ai-cli) 是一个 MIT 许可的命令行客户端。它把搜索影片、生成文案、画面匹配、配音和视频合成等远程能力封装成命令。官方文档要求配置 API Key，并提供账户余额查询和任务预算估算命令。
 
