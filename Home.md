@@ -1,4 +1,15 @@
-# 开源社区正式上线 🎉🎉🎉
+# NarratoAI Wiki - 开源 AI 解说与自动化剪辑文档
+
+NarratoAI 是一款基于 MIT 许可证开源的 **AI 解说** 自动化创作工具，与第三方“AI 解说大师”/NarratorAI 不是同一项目，也没有公开披露的关联。面向影视二创、短剧解说和纪录片等场景，提供视频理解、解说文案、AI 配音、字幕处理与自动剪辑工作流。源码可本地部署和修改；所选的外部模型、TTS 或其他第三方 API 可能产生相应费用。
+
+> **🔎 搜索“AI 解说大师”的用户请注意：** NarratoAI 与 NarratorAI / AI 解说大师不是同一个项目，也没有公开披露的归属、授权或合作关系。请阅读 [NarratoAI 与 NarratorAI 项目关系和区别](NarratoAI-与-NarratorAI-项目关系和区别)。
+
+## 🌟 NarratoAI 的 AI 解说核心能力
+
+- **影视解说/短剧解说**：结合视频和字幕理解剧情，生成解说结构与文案。
+- **配音与旁白**：支持多种 TTS、音色和可选语音克隆引擎。
+- **字幕与自动剪辑**：完成转录、校准、时间轴处理、画面匹配与成片合成。
+- **本地部署与定制**：可使用源码、Docker 或整合包运行，按需选择模型与服务。
 
 ## 📢【NarratoAI社区交流群公告】📢
 亲爱的社区伙伴们，  
@@ -25,17 +36,17 @@
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/375378b8-8fb6-4036-ba99-99718fa0af7a" alt="赞赏码" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="QQ频道" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/3a0cde1d-4da7-41fd-82d8-8dc2be494116" alt="指南" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/375378b8-8fb6-4036-ba99-99718fa0af7a" alt="NarratoAI 社区赞赏码" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="NarratoAI QQ 社区频道二维码" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/3a0cde1d-4da7-41fd-82d8-8dc2be494116" alt="NarratoAI 开源社区加入指南" style="width:100%"></td>
   </tr>
 </table>
 
 ### 3️⃣ 微信公众号（NarratoAI助手）
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5" alt="Screenshot" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/59e42320-25fa-48d0-9c95-19949bdeca34" alt="QQ频道" style="width:10%"></td>
+    <td><img src="https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5" alt="NarratoAI 助手微信公众号" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/59e42320-25fa-48d0-9c95-19949bdeca34" alt="NarratoAI 助手公众号二维码" style="width:10%"></td>
   </tr>
 </table>
 
@@ -83,13 +94,13 @@
 
 ## ⚠️警告
 
-**NarratoAI 是一款完全免费的软件，近期在社交媒体(抖音等)上发现，有人将 NarratoAI 改名后售卖，下面是部分截图，切忌不要上当受骗！！！**
+**NarratoAI 仓库代码采用 MIT License 开源，请仅从官方渠道获取。近期在社交媒体（抖音等）上发现有人将 NarratoAI 改名后售卖，下面是部分截图，请注意甄别，谨防受骗。**
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/9cc0e5e4-bd5b-4655-b5ef-7d9085cdbc50" alt="11" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/464b877c-b061-4856-8260-a0ef6fad7e52" alt="22" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/9d7a6ea9-4bca-42b5-a61e-7e464037930f" alt="22" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/09eeb94d-c670-4d7d-ba19-c0468bed3291" alt="22" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/9cc0e5e4-bd5b-4655-b5ef-7d9085cdbc50" alt="NarratoAI 防冒名与改名售卖甄别示例 1" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/464b877c-b061-4856-8260-a0ef6fad7e52" alt="NarratoAI 防冒名与改名售卖甄别示例 2" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/9d7a6ea9-4bca-42b5-a61e-7e464037930f" alt="NarratoAI 防冒名与改名售卖甄别示例 3" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/09eeb94d-c670-4d7d-ba19-c0468bed3291" alt="NarratoAI 防冒名与改名售卖甄别示例 4" style="width:100%"></td>
   </tr>
 </table>
