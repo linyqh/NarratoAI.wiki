@@ -15,56 +15,28 @@ NarratoAI 是一款基于 MIT 许可证开源的 **AI 解说** 自动化创作�
 亲爱的社区伙伴们，  
 为满足不同用户的需求，NarratoAI社区现开放两种交流渠道，大家可按需选择加入👇  
 
-### 1️⃣ 免费社群（Discord）  
-👉 加入方式：通过 Discord 平台添加：https://discord.gg/V2pbAqqQNb  
-👉 特点：   
-✅ 社区最新动态、功能更新、资源分享第一时间同步   
-✅ 完全免费开放，无门槛参与   
-⚠️ 温馨提示：需自备网络工具🪜访问  
-
-### 2️⃣ 付费社群（QQ频道）
-👉 加入方式：    
-    ① 支付支持：通过下方「赞赏码」支付19.9元（支持社区运营）    
-    ② 扫码申请：支付完成后，扫描「QQ频道专属二维码」提交入频道申请    
-    ③ 填写信息：在申请理由中备注「已付费+您的微信昵称」（用于核对身份）    
-    ④ 审核入群：管理员24小时内核对信息，通过后邀请您加入频道 (联系管理员 linyqemail@163.com)
- 
-👉 特点：  
-✅ 作者本人在群，问题解答更直接高效   
-✅ 响应速度优先于 Discord 群（尤其紧急问题）   
-🔒 设置说明：付费用于保障内容持续产出与社群长效运营  
-
+### 1 作者抖音号
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/375378b8-8fb6-4036-ba99-99718fa0af7a" alt="NarratoAI 社区赞赏码" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/bc5bbc61-1adc-4781-8e89-341f0088fa39" alt="NarratoAI QQ 社区频道二维码" style="width:100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/3a0cde1d-4da7-41fd-82d8-8dc2be494116" alt="NarratoAI 开源社区加入指南" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/890df3db-798e-4af5-afb9-d728a746bb7e" alt="NarratoAI 抖音号" style="width:100%"></td>
   </tr>
 </table>
 
-### 3️⃣ 微信公众号（NarratoAI助手）
+### 2 QQ社群（pd78179726）
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/74f968b7-e990-4a1e-a0e5-5fb19598792b" alt="NarratoAI QQ社群" style="width:100%"></td>
+  </tr>
+</table>
+<img width="1125" height="1680" alt="9f4817293807f443d3bc41332efe6003" src="https://github.com/user-attachments/assets/890df3db-798e-4af5-afb9-d728a746bb7e" />
+
+### 3 微信公众号（NarratoAI助手）
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/6990401c-dcff-4b57-b28b-dc90733f10a5" alt="NarratoAI 助手微信公众号" style="width:100%"></td>
     <td><img src="https://github.com/user-attachments/assets/59e42320-25fa-48d0-9c95-19949bdeca34" alt="NarratoAI 助手公众号二维码" style="width:10%"></td>
   </tr>
 </table>
-
----
-
-📍 社群矩阵使用指南  
-1. **紧急问题** ➡️ 优先付费社群  
-2. **动态追踪** ➡️ Discord 免费社群  
-3. **自助服务** ➡️ 微信公众号  
----
-
-我们始终相信：  
-🔥 免费渠道保障基础信息普惠  
-💎 付费服务创造深度价值闭环  
-期待与你在不同维度共同成长！  
-
-***
-
 
 
 
