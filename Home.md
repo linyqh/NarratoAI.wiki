@@ -18,17 +18,16 @@ NarratoAI 是一款基于 MIT 许可证开源的 **AI 解说** 自动化创作�
 ### 1 作者抖音号
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/890df3db-798e-4af5-afb9-d728a746bb7e" alt="NarratoAI 抖音号" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/890df3db-798e-4af5-afb9-d728a746bb7e" alt="NarratoAI 抖音号" style="width:50%"></td>
   </tr>
 </table>
 
 ### 2 QQ社群（pd78179726）
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/74f968b7-e990-4a1e-a0e5-5fb19598792b" alt="NarratoAI QQ社群" style="width:100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/74f968b7-e990-4a1e-a0e5-5fb19598792b" alt="NarratoAI QQ社群" style="width:50%"></td>
   </tr>
 </table>
-<img width="1125" height="1680" alt="9f4817293807f443d3bc41332efe6003" src="https://github.com/user-attachments/assets/890df3db-798e-4af5-afb9-d728a746bb7e" />
 
 ### 3 微信公众号（NarratoAI助手）
 <table>
